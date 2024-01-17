@@ -1,1 +1,0 @@
-[ввв](https://github.com/Allmuseve/laboratory4.wiki.git)
