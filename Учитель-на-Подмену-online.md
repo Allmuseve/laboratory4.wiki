@@ -15,4 +15,6 @@
 В итоге мы пришли к спиральной модели!
 ![Снимок экрана 2024-01-17 в 11 49 39](https://github.com/Allmuseve/laboratory4/assets/144238498/be36fc59-6ba5-402b-a169-2335f056507c)
 
-# [Не функциональные требования](https://github.com/Allmuseve/laboratory4/wiki/Не-функциональные-требования)
+## [Не функциональные требования](https://github.com/Allmuseve/laboratory4/wiki/Не-функциональные-требования)
+
+## [Функциональные требования](https://github.com/Allmuseve/laboratory4/wiki/Функциональные-требования)
